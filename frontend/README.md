@@ -1,4 +1,4 @@
-# Frontend Binus Wallet (React, TypeScript, Vite)
+# Frontend Dompet Digital Kampus (React, TypeScript, Vite)
 
 Direktori ini menyimpan aplikasi SPA frontend yang berkomunikasi dengan backend lewat REST API JSON.
 

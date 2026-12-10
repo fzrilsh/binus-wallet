@@ -1,10 +1,10 @@
-# Binus Wallet
+# Dompet Digital Kampus
 
 Aplikasi web dompet digital kampus untuk seleksi ITDEV Binus University (Tema B: skenario klik dua kali). Dibangun memakai Express, TypeScript, Prisma, PostgreSQL 17, dan React dengan TypeScript agar setiap transaksi tetap konsisten tanpa saldo terpotong ganda atau bernilai negatif.
 
-[![PR Governance](https://github.com/fzrilsh/binus-wallet/actions/workflows/pr-governance.yml/badge.svg)](https://github.com/fzrilsh/binus-wallet/actions/workflows/pr-governance.yml)
-[![Open Issues](https://img.shields.io/github/issues/fzrilsh/binus-wallet?style=flat-square&color=1d76db)](https://github.com/fzrilsh/binus-wallet/issues)
-[![Last Commit](https://img.shields.io/github/last-commit/fzrilsh/binus-wallet?style=flat-square&color=0e8a16)](https://github.com/fzrilsh/binus-wallet/commits/main)
+[![PR Governance](https://github.com/fzrilsh/dompet-digital-kampus/actions/workflows/pr-governance.yml/badge.svg)](https://github.com/fzrilsh/dompet-digital-kampus/actions/workflows/pr-governance.yml)
+[![Open Issues](https://img.shields.io/github/issues/fzrilsh/dompet-digital-kampus?style=flat-square&color=1d76db)](https://github.com/fzrilsh/dompet-digital-kampus/issues)
+[![Last Commit](https://img.shields.io/github/last-commit/fzrilsh/dompet-digital-kampus?style=flat-square&color=0e8a16)](https://github.com/fzrilsh/dompet-digital-kampus/commits/main)
 [![Project Board](https://img.shields.io/badge/Project_Board-GitHub_Projects-24292f?style=flat-square&logo=github)](https://github.com/users/fzrilsh/projects/8)
 
 ![Node.js 24 LTS](https://img.shields.io/badge/Node.js-24_LTS-339933?style=flat-square&logo=node.js&logoColor=white)
@@ -32,7 +32,7 @@ Aplikasi web dompet digital kampus untuk seleksi ITDEV Binus University (Tema B:
 
 ## Ringkasan
 
-Binus Wallet memisahkan fitur berdasarkan dua role akun:
+Dompet Digital Kampus memisahkan fitur berdasarkan dua role akun:
 
 - **ADMIN:** mengisi saldo pengguna (top up), melihat daftar pengguna beserta saldonya, dan memantau semua transaksi dengan filter. Admin tidak memiliki dompet dan tidak bisa melakukan transfer.
 - **USER:** melihat saldo sendiri, mencari penerima aktif, mengirim saldo ke akun lain (misalnya akun kantin), dan meninjau riwayat transaksi masuk maupun keluar.
@@ -86,7 +86,7 @@ Dokumentasi spesifikasi OpenAPI akan diekspor ke `docs/api/openapi.json` dan dis
 ## Struktur Monorepo
 
 ```text
-binus-wallet/
+dompet-digital-kampus/
 ├─ backend/      # REST API Express TS, Prisma schema/migrations/seed, dan suite Vitest
 ├─ frontend/     # Aplikasi React TS Vite dan konfigurasi Nginx
 ├─ docs/         # ADR, spesifikasi OpenAPI (openapi.json), diagram, dan ARSITEKTUR.pdf
@@ -107,7 +107,7 @@ Prasyarat yang disepakati tim untuk pengembangan lokal:
 Pantau progres pengerjaan dan jadwal tiap task melalui:
 
 - [Board Rencana Kerja (GitHub Projects)](https://github.com/users/fzrilsh/projects/8)
-- [Daftar Milestones dan Backlog](https://github.com/fzrilsh/binus-wallet/milestones)
+- [Daftar Milestones dan Backlog](https://github.com/fzrilsh/dompet-digital-kampus/milestones)
 
 ## Aturan Kolaborasi
 

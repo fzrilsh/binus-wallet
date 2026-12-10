@@ -1,6 +1,6 @@
-# Panduan Kolaborasi Binus Wallet
+# Panduan Kolaborasi Dompet Digital Kampus
 
-Dokumen ini mengatur alur branch, format Pull Request, dan aturan review tim lima orang di repository `fzrilsh/binus-wallet`.
+Dokumen ini mengatur alur branch, format Pull Request, dan aturan review tim lima orang di repository `fzrilsh/dompet-digital-kampus`.
 
 ## 1. Alur Branch (GitHub Flow)
 
