@@ -63,8 +63,8 @@ Frontend dan backend dibangun sebagai aplikasi terpisah dan berkomunikasi lewat 
 
 | Lapisan | Teknologi | Peran |
 |---|---|---|
-| Backend Runtime & Framework | Node.js 24 LTS, Express, TypeScript | REST API stateless dengan pemisahan layer routes, controllers, services, dan middlewares |
-| ORM & Migration | Prisma ORM | Skema deklaratif, raw SQL migration (`CHECK` dan `LOWER(username)` unique index), serta `$transaction` + query locking |
+| Backend Runtime & Framework | Node.js 24 LTS, Express 5, TypeScript | REST API stateless dengan pemisahan layer routes, controllers, services, dan middlewares (Express 5 meneruskan error async secara otomatis) |
+| ORM & Migration | Prisma ORM 7.x (dikunci) | Skema deklaratif, raw SQL migration (`CHECK` dan `LOWER(username)` unique index), serta `$transaction` + query locking |
 | Validasi & Error Format | Zod, ProblemDetails (RFC 9457) | Validasi payload input dan respons error terstandar dengan kode error eksplisit |
 | Database | PostgreSQL 17 (Docker) | Penyimpanan ACID, row-level locking, dan constraint integritas saldo |
 | Autentikasi | JWT (`jsonwebtoken`), `bcryptjs` | Autentikasi stateless berbasis Bearer token dan pembatasan akses per role |
@@ -123,7 +123,7 @@ Baca aturan lengkapnya di [CONTRIBUTING.md](CONTRIBUTING.md) dan kebijakan penan
 | Kode | Nama | GitHub | Peran | Fokus Utama | Backup |
 |---|---|---|---|---|---|
 | P1 | Fazril | [@fzrilsh](https://github.com/fzrilsh) | Tech Lead dan Backend Core | Setup repo, ERD dan kontrak API, migration dan constraint Prisma, `TransferService` (kasus khusus), test kasus khusus, review PR `special-case`, dokumen kasus khusus dan alasan tech stack | Ufai |
-| P2 | Ufai | *TBD* | Backend | Skeleton backend, auth JWT dan role, ProblemDetails, endpoint top up, saldo, penerima, riwayat, dan admin, Swagger | Fazril |
+| P2 | Ufai | [@Ufaii01](https://github.com/Ufaii01) | Backend | Skeleton backend, auth JWT dan role, ProblemDetails, endpoint top up, saldo, penerima, riwayat, dan admin, Swagger | Fazril |
 | P3 | Kevin | [@kevinvalentinoyi](https://github.com/kevinvalentinoyi) | QA dan DevOps | Docker dan `.env.example`, pipeline CI, seed data, infrastruktur test Testcontainers, test kasus khusus dan fungsional, README final, uji ZIP | Ufai |
-| P4 | Nathan | *TBD* | Frontend Lead | Skeleton frontend, login, route guard dan pesan error, Dashboard dan Kirim Saldo, integrasi FE-BE, video demo | Theo |
+| P4 | Nathan | [@thanthun](https://github.com/thanthun) | Frontend Lead | Skeleton frontend, login, route guard dan pesan error, Dashboard dan Kirim Saldo, integrasi FE-BE, video demo | Theo |
 | P5 | Theo | [@sponjb0b](https://github.com/sponjb0b) | Frontend dan Dokumentasi | Halaman Riwayat dan Admin, diagram arsitektur dan flow diagram, dokumen arsitektur PDF, pengelolaan GitHub Projects board | Nathan |

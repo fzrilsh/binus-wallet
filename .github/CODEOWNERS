@@ -1,9 +1,11 @@
 # Code Ownership: Binus Wallet
-# Hanya sertakan username GitHub yang sudah terkonfirmasi agar parser GitHub CODEOWNERS tetap valid.
-# TODO: Tambahkan handle GitHub Ufai (P2) dan Nathan (P4) setelah dikonfirmasi.
+# Aturan GitHub CODEOWNERS menggunakan last-match-wins, jadi rule lebih spesifik diletakkan setelah rule folder induk.
 
 # Default fallback owner
 * @fzrilsh
+
+# Backend umum (P2 dan P1)
+/backend/ @Ufaii01 @fzrilsh
 
 # Schema database, migrations, dan modul transfer kasus khusus (P1)
 /backend/prisma/ @fzrilsh
@@ -19,8 +21,8 @@
 # Aturan repo dan workflow CI
 /.github/ @fzrilsh @kevinvalentinoyi
 
-# Frontend (P5; TODO: tambahkan P4 Nathan)
-/frontend/ @sponjb0b
+# Frontend (P4 dan P5)
+/frontend/ @thanthun @sponjb0b
 
 # Dokumentasi dan diagram arsitektur (P5 dan P1)
 /docs/ @sponjb0b @fzrilsh
