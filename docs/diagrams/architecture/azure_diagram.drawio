@@ -82,10 +82,10 @@
         <mxCell id="e_ing_apin" edge="1" parent="app_subnet" source="ingress_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#166534;dashed=1;exitX=0.85;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="apin_box">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="data_subnet" parent="vnet_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;verticalAlign=top;spacingTop=8;fontSize=12;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Private Data Subnet (Private Endpoints, Tidak Terekspos ke Internet Publik)&lt;/b&gt;" vertex="1">
+        <mxCell id="data_subnet" parent="vnet_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;verticalAlign=top;spacingTop=8;fontSize=12;arcSize=18;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Private Data Subnet (Private Endpoints, Tidak Terekspos ke Internet Publik)&lt;/b&gt;" vertex="1">
           <mxGeometry height="205" width="620" x="25" y="375" as="geometry" />
         </mxCell>
-        <mxCell id="pg_box" parent="data_subnet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ebf4fc;strokeColor=#005a9e;strokeWidth=2;verticalAlign=bottom;spacingBottom=8;fontSize=11;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Azure Database for PostgreSQL&lt;/b&gt;&lt;br&gt;Flexible Server v17 + PgBouncer&lt;br&gt;&lt;font color=&quot;#1f2937&quot;&gt;DB: dompet_digital_kampus&lt;br&gt;ACID · CHECK (balance &amp;gt;= 0)&lt;br&gt;UNIQUE (user, idempotency_key)&lt;/font&gt;" vertex="1">
+        <mxCell id="pg_box" parent="data_subnet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ebf4fc;strokeColor=#005a9e;strokeWidth=2;verticalAlign=bottom;spacingBottom=8;fontSize=11;" value="&lt;b style=&quot;color: rgb(17, 24, 39);&quot;&gt;Azure Database for PostgreSQL&lt;/b&gt;&lt;br&gt;Flexible Server v17 + PgBouncer&lt;br&gt;&lt;font color=&quot;#1f2937&quot;&gt;DB: dompet_digital_kampus&lt;br&gt;ACID · CHECK (balance &amp;gt;= 0)&lt;br&gt;UNIQUE (initiated_by_user_id, idempotency_key)&lt;/font&gt;" vertex="1">
           <mxGeometry height="150" width="270" x="25" y="38" as="geometry" />
         </mxCell>
         <mxCell id="pg_icon" parent="pg_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/databases/Azure_Database_PostgreSQL_Server.svg;" value="" vertex="1">
@@ -98,10 +98,14 @@
           <mxGeometry height="48" width="48" x="111" y="12" as="geometry" />
         </mxCell>
         <mxCell id="e_api_pg" edge="1" parent="vnet_group" source="app_subnet" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#005a9e;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pg_box" value="Prisma 7 ORM (TLS)">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" x="-0.5467" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="e_api_redis" edge="1" parent="vnet_group" source="app_subnet" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#b45309;dashed=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="redis_box" value="Cache-Aside &amp;amp; Rate Limit (TLS)">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" x="-0.5467" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="secops_group" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;dashed=1;verticalAlign=top;spacingTop=8;fontSize=13;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Security, Registry &amp;amp; Monitoring&lt;/b&gt;" vertex="1">
           <mxGeometry height="600" width="250" x="1350" y="110" as="geometry" />
@@ -118,7 +122,7 @@
         <mxCell id="acr_icon" parent="acr_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/containers/Container_Registries.svg;" value="" vertex="1">
           <mxGeometry height="48" width="48" x="81" y="12" as="geometry" />
         </mxCell>
-        <mxCell id="mon_box" parent="secops_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#475569;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=10;fontSize=11;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Azure Monitor &amp;amp;&lt;br&gt;Application Insights&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;• Logs &amp;amp; Auto-Scale Metrics&lt;br&gt;• Alerts &amp;amp; ProblemDetails traceId&lt;/font&gt;" vertex="1">
+        <mxCell id="mon_box" parent="secops_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#475569;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=10;fontSize=11;" value="&lt;b style=&quot;color: rgb(17, 24, 39);&quot;&gt;Azure Monitor &amp;amp;&lt;br&gt;Application Insights&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;• Logs &amp;amp; Auto-Scale Metrics&lt;br&gt;•&amp;nbsp;Alerts &amp;amp; Error Tracking (HTTP 5xx)&lt;/font&gt;" vertex="1">
           <mxGeometry height="155" width="210" x="20" y="400" as="geometry" />
         </mxCell>
         <mxCell id="mon_icon" parent="mon_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/management_governance/Monitor.svg;" value="" vertex="1">
@@ -154,17 +158,35 @@
         <mxCell id="e_app_mon" edge="1" parent="1" source="vnet_group" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#475569;dashed=1;exitX=1;exitY=0.85;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mon_box" value="Telemetry &amp;amp; Logs">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e_gha_spa" edge="1" parent="1" source="gha_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#334155;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="spa_box" value="Deploy SPA &amp;amp; Purge CDN Cache">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="e_gha_spa" edge="1" parent="1" source="gha_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#334155;labelBackgroundColor=#ffffff;exitX=0;exitY=0.7;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="spa_box" value="Deploy SPA">
+          <mxGeometry relative="1" x="-0.35" as="geometry">
             <Array as="points">
-              <mxPoint x="440" y="832" />
+              <mxPoint x="440" y="849" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e_gha_acr" edge="1" parent="1" source="gha_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#334155;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="secops_group" value="Push Docker Image &amp;amp; Deploy Revision">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="e_gha_afd" edge="1" parent="1" source="gha_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#0078D4;dashed=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.3;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" target="afd_box" value="Purge CDN Cache">
+          <mxGeometry relative="1" x="-0.55" as="geometry">
             <Array as="points">
-              <mxPoint x="1475" y="832" />
+              <mxPoint x="586" y="815" />
+              <mxPoint x="586" y="295" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_gha_aca" edge="1" parent="1" source="gha_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#166534;dashed=1;labelBackgroundColor=#ffffff;exitX=0.1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.78;entryDx=0;entryDy=0;" target="app_subnet" value="Deploy Revision">
+          <mxGeometry relative="1" x="-0.45" as="geometry">
+            <Array as="points">
+              <mxPoint x="779" y="730" />
+              <mxPoint x="606" y="730" />
+              <mxPoint x="606" y="388" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_gha_acr" edge="1" parent="1" source="gha_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#334155;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="acr_box" value="Push Docker Image">
+          <mxGeometry relative="1" x="-0.536" as="geometry">
+            <Array as="points">
+              <mxPoint x="1620" y="832" />
+              <mxPoint x="1620" y="407.5" />
             </Array>
           </mxGeometry>
         </mxCell>
