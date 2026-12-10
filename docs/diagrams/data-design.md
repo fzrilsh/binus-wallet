@@ -14,6 +14,10 @@ Dokumen ini menjadi acuan tunggal untuk perancangan tabel, tipe data PostgreSQL,
 
 ## 1. Entity Relationship Diagram (ERD)
 
+![ERD PostgreSQL 17 Dompet Digital Kampus](./erd.png)
+
+Sumber vektor dapat dilihat di [erd.svg](./erd.svg). Versi teks Mermaid dipertahankan di bawah ini sebagai referensi yang mudah di-diff pada GitHub:
+
 ```mermaid
 erDiagram
     USERS ||--o| WALLETS : "memiliki (khusus role USER)"
