@@ -1,0 +1,26 @@
+# Code Ownership — Binus Wallet
+# Catatan: Hanya sertakan username GitHub yang sudah terkonfirmasi agar parser GitHub CODEOWNERS valid.
+# TODO: Tambahkan handle GitHub P2 (Ufai) dan P4 (Nathan) setelah dikonfirmasi.
+
+# Default fallback owner
+* @fzrilsh
+
+# Database schema, migrations, & core transfer special-case (P1)
+/backend/prisma/ @fzrilsh
+/backend/src/services/transfer* @fzrilsh
+/backend/src/controllers/me/transfers* @fzrilsh
+
+# Integration tests, Docker, environment template, & scripts (P3 + P1)
+/backend/tests/ @kevinvalentinoyi @fzrilsh
+/docker-compose.yml @kevinvalentinoyi
+/.env.example @kevinvalentinoyi
+/scripts/ @kevinvalentinoyi @fzrilsh
+
+# GitHub governance & CI/CD
+/.github/ @fzrilsh @kevinvalentinoyi
+
+# Frontend (P5; TODO: tambah P4 Nathan)
+/frontend/ @sponjb0b
+
+# Documentation & architecture diagrams (P5 + P1)
+/docs/ @sponjb0b @fzrilsh

@@ -1,0 +1,49 @@
+name: Bug Report
+description: Laporkan bug yang ditemukan saat integrasi atau bug bash tim.
+title: "[BUG] Deskripsi singkat bug"
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Critical (Blocker / Kasus Khusus / Saldo Salah)
+        - High (Alur Utama Gagal)
+        - Medium
+        - Low
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - BE
+        - FE
+        - DB
+        - OPS
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Langkah Reproduksi
+      placeholder: |
+        1. Login sebagai ...
+        2. Buka halaman ...
+        3. Klik ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Perilaku Diharapkan vs Aktual
+      description: Jelaskan apa yang seharusnya terjadi dan apa yang terjadi sekarang.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log / Screenshot / Response Error
+      description: Tempelkan output ProblemDetails atau screenshot bila ada.

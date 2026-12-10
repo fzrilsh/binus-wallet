@@ -1,0 +1,63 @@
+name: Task Backlog
+description: Buat issue baru untuk task fitur, infrastruktur, testing, atau dokumentasi.
+title: "[TASK-ID] Judul singkat task"
+labels: []
+body:
+  - type: input
+    id: task_id
+    attributes:
+      label: Task ID
+      description: Kode task sesuai backlog (contoh BE-02, FE-01, TEST-02)
+      placeholder: "BE-02"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - BE
+        - FE
+        - DB
+        - TEST
+        - OPS
+        - DOC
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - High (Critical Path)
+        - Medium
+        - Low (Bonus)
+    validations:
+      required: true
+  - type: input
+    id: depends_on
+    attributes:
+      label: Depends on
+      description: ID task atau issue yang harus selesai lebih dulu (opsional)
+      placeholder: "D-02, DB-01"
+  - type: textarea
+    id: description
+    attributes:
+      label: Deskripsi
+      description: Jelaskan ruang lingkup pekerjaan yang perlu dilakukan.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Kriteria 1
+        - [ ] Kriteria 2
+    validations:
+      required: true
+  - type: textarea
+    id: tech_notes
+    attributes:
+      label: Catatan Teknis
+      description: Referensi ke kontrak API, ERD, atau kasus khusus (opsional)
