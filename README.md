@@ -1,6 +1,6 @@
 # Dompet Digital Kampus
 
-Aplikasi web dompet digital kampus untuk seleksi ITDEV Binus University (Tema B: skenario klik dua kali). Dibangun memakai Express, TypeScript, Prisma, PostgreSQL 17, dan React dengan TypeScript agar setiap transaksi tetap konsisten tanpa saldo terpotong ganda atau bernilai negatif.
+Aplikasi web dompet digital kampus untuk seleksi IT Division BINUS University (Tema B: skenario klik dua kali). Dibangun memakai Express, TypeScript, Prisma, PostgreSQL 17, dan React dengan TypeScript agar setiap transaksi tetap konsisten tanpa saldo terpotong ganda atau bernilai negatif.
 
 [![PR Governance](https://github.com/fzrilsh/dompet-digital-kampus/actions/workflows/pr-governance.yml/badge.svg)](https://github.com/fzrilsh/dompet-digital-kampus/actions/workflows/pr-governance.yml)
 [![Open Issues](https://img.shields.io/github/issues/fzrilsh/dompet-digital-kampus?style=flat-square&color=1d76db)](https://github.com/fzrilsh/dompet-digital-kampus/issues)
