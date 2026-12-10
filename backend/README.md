@@ -1,4 +1,4 @@
-# Backend Binus Wallet (Express, TypeScript, Prisma)
+# Backend Dompet Digital Kampus (Express, TypeScript, Prisma)
 
 Direktori ini menyimpan kode backend REST API dan integration tests.
 
