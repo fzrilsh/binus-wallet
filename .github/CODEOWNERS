@@ -1,24 +1,25 @@
 # Code Ownership: Binus Wallet
 # GitHub CODEOWNERS uses last-match-wins, so more specific paths appear below parent directories.
+# Every path lists at least two owners (primary and backup) so no author is blocked from getting a review.
 
-# Default fallback owner
-* @fzrilsh
+# Default fallback owners (P1 and P3)
+* @fzrilsh @kevinvalentinoyi
 
 # General backend (P2 and P1)
 /backend/ @Ufaii01 @fzrilsh
 
-# Database schema, migrations, and transfer special-case module (P1)
-/backend/prisma/ @fzrilsh
-/backend/src/services/transfer* @fzrilsh
-/backend/src/controllers/me/transfers* @fzrilsh
+# Database schema, migrations, and transfer special-case module (P1, backup P2)
+/backend/prisma/ @fzrilsh @Ufaii01
+/backend/src/services/transfer* @fzrilsh @Ufaii01
+/backend/src/controllers/me/transfers* @fzrilsh @Ufaii01
 
 # Integration tests, Docker, environment template, and scripts (P3 and P1)
 /backend/tests/ @kevinvalentinoyi @fzrilsh
-/docker-compose.yml @kevinvalentinoyi
-/.env.example @kevinvalentinoyi
+/docker-compose.yml @kevinvalentinoyi @fzrilsh
+/.env.example @kevinvalentinoyi @fzrilsh
 /scripts/ @kevinvalentinoyi @fzrilsh
 
-# Repository configuration and CI workflows
+# Repository configuration and CI workflows (P1 and P3)
 /.github/ @fzrilsh @kevinvalentinoyi
 
 # Frontend (P4 and P5)
