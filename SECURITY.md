@@ -1,13 +1,13 @@
-# Security Policy — Binus Wallet
+# Kebijakan Keamanan Binus Wallet
 
-## Kebijakan Pengelolaan Rahasia (Secret Hygiene)
+## Menjaga Kredensial dan File Lingkungan
 
-1. **Dilarang keras** melakukan commit file `.env`, password database asli, private key, atau `JWT_SECRET` produksi/demo ke repository Git.
-2. Seluruh variabel sensitif hanya disimpan di `.env` lokal (yang sudah masuk `.gitignore`) dan didokumentasikan strukturnya di `.env.example`.
-3. Kredensial akun demo (`admin`, `andi`, `budi`, `kantin`) di seeder bersifat non-rahasia khusus pengujian lokal dan akan didokumentasikan di `README.md`.
+1. Jangan commit file `.env`, password database asli, private key, atau `JWT_SECRET` ke repository Git.
+2. Simpan seluruh variabel sensitif hanya di file `.env` lokal (sudah diabaikan oleh `.gitignore`), dan catat daftar variabelnya dengan nilai placeholder di `.env.example`.
+3. Akun demo pada seeder (`admin`, `andi`, `budi`, `kantin`) hanya dipakai untuk pengujian lokal dan akan didokumentasikan di `README.md`.
 
 ## Pelaporan Bug atau Celah Keamanan
 
-Jika menemukan celah keamanan (misalnya potensi *race condition*, bypass otorisasi role, kebocoran stack trace, atau rahasia yang tidak sengaja ter-commit):
-- Buat GitHub Issue dengan template **Bug Report** (untuk bug fungsional non-sensitif), atau
-- Hubungi langsung Tech Lead (**P1 — Fazril**, `@fzrilsh`) untuk penanganan segera dan rotasi kredensial bila menyangkut rahasia.
+Jika kamu menemukan bug atau celah keamanan (misalnya potensi race condition, bypass cek role, stack trace bocor ke respons API, atau rahasia yang tidak sengaja ter-commit):
+- Buat GitHub Issue lewat template Bug Report untuk bug fungsional non-sensitif.
+- Hubungi langsung Tech Lead (Fazril, P1, `@fzrilsh`) untuk penanganan cepat dan rotasi kredensial jika menyangkut data rahasia.

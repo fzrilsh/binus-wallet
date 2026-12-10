@@ -1,42 +1,42 @@
 # Binus Wallet
 
-Aplikasi web dompet digital kampus (**Tema B — "Klik dua kali"**) untuk seleksi ITDEV Binus University. Dibangun dengan fokus pada integritas data transaksi keuangan menggunakan **Express + TypeScript + Prisma + PostgreSQL 17 (Docker)** dan **React + TypeScript + Vite**.
+Aplikasi web dompet digital kampus untuk seleksi ITDEV Binus University (Tema B: skenario klik dua kali). Admin mengisi saldo pengguna lewat top up dan memantau transaksi, sedangkan pengguna mengirim saldo ke akun lain dan mengecek saldo maupun riwayatnya. Sistem dibangun memakai Express, TypeScript, Prisma, PostgreSQL 17 di Docker, dan React dengan TypeScript agar transaksi tetap konsisten tanpa saldo terpotong ganda atau bernilai negatif.
 
-> **Status Repository:** Setup awal & tata kelola kolaborasi selesai (`S-01`). Instruksi menjalankan aplikasi & pengujian otomatis akan dilengkapi oleh P3 (Kevin) setelah skeleton Docker, backend, dan frontend selesai.
+> Status repo: setup awal dan aturan kerja repo sudah selesai (`S-01`). Panduan menjalankan aplikasi dan test akan dilengkapi oleh Kevin (P3) setelah skeleton Docker, backend, dan frontend masuk.
 
 ## Tautan Penting
 
-- **Rencana Kerja (GitHub Projects — Public):** https://github.com/users/fzrilsh/projects/8
-- **Milestones & Backlog:** https://github.com/fzrilsh/binus-wallet/milestones
-- **Panduan Kolaborasi Tim:** [CONTRIBUTING.md](CONTRIBUTING.md)
+- [Board Rencana Kerja di GitHub Projects (publik)](https://github.com/users/fzrilsh/projects/8)
+- [Daftar Milestones dan Backlog](https://github.com/fzrilsh/binus-wallet/milestones)
+- [Panduan Kolaborasi Tim](CONTRIBUTING.md)
 
-## Anggota Tim & Peran
+## Anggota Tim dan Peran
 
 | Kode | Nama | GitHub | Peran | Fokus Utama |
 |---|---|---|---|---|
-| P1 | Fazril | [@fzrilsh](https://github.com/fzrilsh) | Tech Lead & Backend Core | Repo setup, ERD & kontrak API, Prisma migration & constraints, `TransferService` (kasus khusus), test kasus khusus, review PR `special-case` |
-| P2 | Ufai | *TBD* | Backend | Skeleton backend, auth JWT & role, ProblemDetails error handling, endpoint top up/saldo/riwayat/admin, Swagger |
-| P3 | Kevin | [@kevinvalentinoyi](https://github.com/kevinvalentinoyi) | QA & DevOps | Docker & `.env.example`, CI pipeline, seed data, Testcontainers test suite, test kasus khusus, README final & uji ZIP |
-| P4 | Nathan | *TBD* | Frontend Lead | Skeleton frontend, auth flow & route guard, halaman Dashboard & Kirim Saldo, integrasi FE–BE, video demo |
-| P5 | Theo | [@sponjb0b](https://github.com/sponjb0b) | Frontend & Dokumentasi | Halaman Riwayat & Admin, diagram arsitektur & flow diagram, dokumen arsitektur PDF, GitHub Projects board |
+| P1 | Fazril | [@fzrilsh](https://github.com/fzrilsh) | Tech Lead dan Backend Core | Setup repo, ERD dan kontrak API, migration dan constraint Prisma, `TransferService` (kasus khusus), test kasus khusus, review PR `special-case` |
+| P2 | Ufai | *TBD* | Backend | Skeleton backend, auth JWT dan role, format error ProblemDetails, endpoint top up, saldo, riwayat, dan admin, Swagger |
+| P3 | Kevin | [@kevinvalentinoyi](https://github.com/kevinvalentinoyi) | QA dan DevOps | Docker dan `.env.example`, pipeline CI, seed data, suite Testcontainers, test kasus khusus, README final dan uji ZIP |
+| P4 | Nathan | *TBD* | Frontend Lead | Skeleton frontend, alur login dan route guard, halaman Dashboard dan Kirim Saldo, integrasi FE-BE, video demo |
+| P5 | Theo | [@sponjb0b](https://github.com/sponjb0b) | Frontend dan Dokumentasi | Halaman Riwayat dan Admin, diagram arsitektur dan flow diagram, dokumen arsitektur PDF, GitHub Projects board |
 
 ## Tech Stack
 
-- **Backend:** Node.js 24 LTS, Express, TypeScript, Prisma ORM, Zod, `jsonwebtoken`, `bcryptjs`
-- **Database:** PostgreSQL 17 (berjalan di Docker Compose)
-- **Frontend:** React, TypeScript, Vite, TanStack Query, Axios
-- **Testing:** Vitest, Supertest, Testcontainers (`@testcontainers/postgresql`)
-- **Infra & CI:** Docker Compose, Nginx reverse proxy, GitHub Actions
+- Backend: Node.js 24 LTS, Express, TypeScript, Prisma ORM, Zod, `jsonwebtoken`, `bcryptjs`
+- Database: PostgreSQL 17 di Docker Compose
+- Frontend: React, TypeScript, Vite, TanStack Query, Axios
+- Testing: Vitest, Supertest, Testcontainers (`@testcontainers/postgresql`)
+- Infra dan CI: Docker Compose, Nginx reverse proxy, GitHub Actions
 
 ## Struktur Monorepo
 
 ```text
 binus-wallet/
-├─ backend/      # Express TS API, Prisma schema/migrations/seed, & Vitest integration tests
-├─ frontend/     # React TS Vite SPA & Nginx config
-├─ docs/         # ADR, OpenAPI spec (openapi.json), diagram arsitektur/flow, ARSITEKTUR.pdf
-├─ scripts/      # Skrip demo double-pay & generator ZIP pengumpulan
-└─ .github/      # CODEOWNERS, PR/Issue templates, & GitHub Actions workflows
+├─ backend/      # REST API Express TS, schema/migrations/seed Prisma, dan integration tests Vitest
+├─ frontend/     # Aplikasi React TS Vite dan konfigurasi Nginx
+├─ docs/         # ADR, spesifikasi OpenAPI (openapi.json), diagram, dan ARSITEKTUR.pdf
+├─ scripts/      # Skrip demo double-pay dan pembuat ZIP pengumpulan
+└─ .github/      # CODEOWNERS, template PR/issue, dan workflow GitHub Actions
 ```
 
 ## Cara Berkontribusi

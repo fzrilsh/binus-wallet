@@ -1,5 +1,5 @@
 name: Bug Report
-description: Laporkan bug yang ditemukan saat integrasi atau bug bash tim.
+description: Laporkan bug yang ditemukan saat integrasi atau uji bersama.
 title: "[BUG] Deskripsi singkat bug"
 labels: ["bug"]
 body:
@@ -39,11 +39,11 @@ body:
     id: expected_actual
     attributes:
       label: Perilaku Diharapkan vs Aktual
-      description: Jelaskan apa yang seharusnya terjadi dan apa yang terjadi sekarang.
+      description: Jelaskan hasil yang seharusnya muncul dan yang terjadi sekarang.
     validations:
       required: true
   - type: textarea
     id: logs
     attributes:
-      label: Log / Screenshot / Response Error
-      description: Tempelkan output ProblemDetails atau screenshot bila ada.
+      label: Log atau Screenshot Error
+      description: Tempelkan respons ProblemDetails atau screenshot bila ada.

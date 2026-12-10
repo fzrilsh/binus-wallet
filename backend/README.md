@@ -1,6 +1,6 @@
-# Backend — Binus Wallet (Express + TypeScript + Prisma)
+# Backend Binus Wallet (Express, TypeScript, Prisma)
 
-Direktori ini berisi seluruh kode backend REST API dan integration tests.
+Direktori ini menyimpan kode backend REST API dan integration tests.
 
 ## Struktur Target
 
@@ -31,7 +31,8 @@ backend/
    └─ admin/
 ```
 
-## Kepemilikan Area
-- **P2 (Ufai):** Skeleton Express TS, Auth/JWT, ProblemDetails error handler, endpoints saldo/penerima/riwayat/admin, TopupService, Swagger UI.
-- **P1 (Fazril):** Prisma schema & migrations (`CHECK` & `LOWER(username)` constraints), `TransferService` (kasus khusus idempotency, locking, rollback).
-- **P3 (Kevin):** Seeder idempotent, Testcontainers suite, & Docker/CI.
+## Pembagian Area
+
+- Ufai (P2): skeleton Express TS, auth JWT, middleware ProblemDetails, endpoint saldo/penerima/riwayat/admin, `TopupService`, dan Swagger UI.
+- Fazril (P1): schema dan migration Prisma (`CHECK` dan `LOWER(username)`), serta `TransferService` (idempotency, row lock, rollback).
+- Kevin (P3): seeder idempotent, suite Testcontainers, Docker, dan CI.
