@@ -1,0 +1,84 @@
+<mxfile host="app.diagrams.net" agent="Antigravity">
+  <diagram id="docker-arch-dompet-digital" name="Docker &amp; Component Architecture">
+    <mxGraphModel dx="1700" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1640" pageHeight="686" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ebf4fc;strokeColor=#0078D4;strokeWidth=2;align=center;verticalAlign=middle;" value="&lt;b style=&quot;font-size:18px; color:#111827;&quot;&gt;Arsitektur Sistem &amp;amp; Container Docker: Dompet Digital Kampus&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px; color:#374151;&quot;&gt;docker compose up --build · Single Origin http://localhost:3000 · React TS + Vite · Nginx (web:3000) · Express 5 + Prisma 7 (api:8080) · PostgreSQL 17 (db:5432) · Redis 7 (Opsional)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="68" width="1560" x="40" y="24" as="geometry" />
+        </mxCell>
+        <mxCell id="client_group" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;dashed=1;verticalAlign=top;spacingTop=10;fontSize=13;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Client (Host)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="496" width="240" x="40" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="browser_box" parent="client_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#475569;strokeWidth=1.8;verticalAlign=bottom;spacingBottom=16;fontSize=11;" value="&lt;b style=&quot;color:#111827; font-size:14px;&quot;&gt;Browser&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1f2937&quot;&gt;React + TypeScript + Vite&lt;br&gt;SPA · TanStack Query &amp;amp; Axios&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#005a9e&quot;&gt;&lt;b&gt;http://localhost:3000&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="200" width="200" x="20" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="browser_icon" parent="browser_box" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48cmVjdCB4PSI0IiB5PSIxMCIgd2lkdGg9IjU2IiBoZWlnaHQ9IjQ0IiByeD0iNiIgZmlsbD0iI2ViZjRmYyIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxwYXRoIGQ9Ik00IDIxaDU2IiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTUuNSIgcj0iMiIgZmlsbD0iIzQ3NTU2OSIvPjxjaXJjbGUgY3g9IjE5IiBjeT0iMTUuNSIgcj0iMiIgZmlsbD0iIzQ3NTU2OSIvPjxjaXJjbGUgY3g9IjI2IiBjeT0iMTUuNSIgcj0iMiIgZmlsbD0iIzQ3NTU2OSIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzciIHI9IjMiIGZpbGw9IiMwMDc4RDQiLz48ZWxsaXBzZSBjeD0iMzIiIGN5PSIzNyIgcng9IjE0IiByeT0iNS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDc4RDQiIHN0cm9rZS13aWR0aD0iMS44Ii8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzciIHJ4PSIxNCIgcnk9IjUuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA3OEQ0IiBzdHJva2Utd2lkdGg9IjEuOCIgdHJhbnNmb3JtPSJyb3RhdGUoNjAgMzIgMzcpIi8+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzciIHJ4PSIxNCIgcnk9IjUuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA3OEQ0IiBzdHJva2Utd2lkdGg9IjEuOCIgdHJhbnNmb3JtPSJyb3RhdGUoMTIwIDMyIDM3KSIvPjwvc3ZnPg==;" value="" vertex="1">
+          <mxGeometry height="56" width="56" x="72" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="docker_group" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#0284c7;strokeWidth=2;dashed=1;dashPattern=8 4;verticalAlign=top;spacingTop=10;fontSize=13;align=left;spacingLeft=18;" value="&lt;b style=&quot;color:#0369a1;&quot;&gt;Docker Compose Network (docker compose up --build)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="496" width="1180" x="420" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="web_group" parent="docker_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f7ff;strokeColor=#0078D4;dashed=1;verticalAlign=top;spacingTop=10;fontSize=12;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Container: web (Reverse Proxy)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="424" width="260" x="24" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="nginx_box" parent="web_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ebf4fc;strokeColor=#0078D4;strokeWidth=2;verticalAlign=bottom;spacingBottom=14;fontSize=11;" value="&lt;b style=&quot;color:#111827; font-size:14px;&quot;&gt;Nginx (web:3000)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;build: frontend/ · Port host :3000&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#005a9e&quot;&gt;Serve build statis React SPA&lt;br&gt;Proxy /api/* &amp;amp; /health → api:8080&lt;/font&gt;" vertex="1">
+          <mxGeometry height="200" width="224" x="18" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="nginx_icon" parent="nginx_box" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48cG9seWdvbiBwb2ludHM9IjMyLDQgNTYsMTggNTYsNDYgMzIsNjAgOCw0NiA4LDE4IiBmaWxsPSIjMDA3OEQ0Ii8+PHBhdGggZD0iTTIyIDQ0VjIwbDIwIDI0VjIwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=;" value="" vertex="1">
+          <mxGeometry height="56" width="56" x="84" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="nginx_note" parent="web_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#93c5fd;strokeWidth=1.2;align=center;verticalAlign=middle;fontSize=11;fontColor=#1e3a8a;" value="&lt;b&gt;Single Origin (:3000)&lt;/b&gt;&lt;br&gt;Frontend &amp;amp; API dalam satu origin&lt;br&gt;tanpa perlu konfigurasi CORS" vertex="1">
+          <mxGeometry height="74" width="224" x="18" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="api_group" parent="docker_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#166534;dashed=1;verticalAlign=top;spacingTop=10;fontSize=12;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Container: api (Backend Application)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="424" width="320" x="394" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="api_box" parent="api_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#166534;strokeWidth=2.2;verticalAlign=bottom;spacingBottom=14;fontSize=11;" value="&lt;b style=&quot;color:#111827; font-size:13.5px;&quot;&gt;Express 5 + Prisma 7 API (api:8080)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;build: backend/ · Node 24 LTS · Port host :8080&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#166534&quot;&gt;Stateless (JWT Bearer) · Zod · ProblemDetails&lt;br&gt;Start: prisma migrate deploy &amp;amp; seed idempotent&lt;br&gt;Swagger UI (/api/docs) · Rate Limiter&lt;/font&gt;" vertex="1">
+          <mxGeometry height="240" width="284" x="18" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="api_icon" parent="api_box" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48cmVjdCB4PSI2IiB5PSIxMCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjE4IiByeD0iNCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMTY2NTM0IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxyZWN0IHg9IjYiIHk9IjM2IiB3aWR0aD0iNTIiIGhlaWdodD0iMTgiIHJ4PSI0IiBmaWxsPSIjMTY2NTM0Ii8+PGNpcmNsZSBjeD0iMTUiIGN5PSIxOSIgcj0iMi41IiBmaWxsPSIjMTY2NTM0Ii8+PGNpcmNsZSBjeD0iMjMiIGN5PSIxOSIgcj0iMi41IiBmaWxsPSIjMTY2NTM0Ii8+PHJlY3QgeD0iMzMiIHk9IjE2LjUiIHdpZHRoPSIxOCIgaGVpZ2h0PSI1IiByeD0iMiIgZmlsbD0iI2JiZjdkMCIvPjx0ZXh0IHg9IjMyIiB5PSI0OSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BUEkgwrcgVFM8L3RleHQ+PC9zdmc+;" value="" vertex="1">
+          <mxGeometry height="56" width="56" x="114" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="api_layers" parent="api_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#86efac;strokeWidth=1.5;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=10;fontSize=10.5;fontColor=#1f2937;" value="&lt;b style=&quot;color:#14532d;&quot;&gt;Lapisan Internal Backend:&lt;/b&gt;&lt;br&gt;• Routes &amp;amp; Middlewares (JWT, requireRole, Zod)&lt;br&gt;• Controllers → Services (Transfer, Topup, Auth)&lt;br&gt;• Prisma 7 / Data · Error Middleware (RFC 9457)" vertex="1">
+          <mxGeometry height="104" width="284" x="18" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="data_group" parent="docker_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;dashed=1;verticalAlign=top;spacingTop=10;fontSize=12;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Data &amp;amp; Cache Containers&lt;/b&gt;" vertex="1">
+          <mxGeometry height="424" width="312" x="844" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="pg_box" parent="data_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ebf4fc;strokeColor=#005a9e;strokeWidth=2;verticalAlign=bottom;spacingBottom=12;fontSize=10.5;" value="&lt;b style=&quot;color:#111827; font-size:13.5px;&quot;&gt;PostgreSQL 17 (db:5432)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;postgres:17-alpine · Port host :5432&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#005a9e&quot;&gt;&lt;b&gt;Sumber Kebenaran&lt;/b&gt; · Volume: pgdata&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#1f2937&quot;&gt;ACID · CHECK (balance &amp;gt;= 0) · FOR UPDATE&lt;br&gt;UNIQUE (initiated_by_user_id, idempotency_key)&lt;br&gt;Healthcheck: pg_isready&lt;/font&gt;" vertex="1">
+          <mxGeometry height="206" width="276" x="18" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pg_icon" parent="pg_box" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48cGF0aCBkPSJNMTIgMTZjMC01LjUgOS0xMCAyMC0xMHMyMCA0LjUgMjAgMTB2MzJjMCA1LjUtOSAxMC0yMCAxMHMtMjAtNC41LTIwLTEwVjE2eiIgZmlsbD0iIzAwNWE5ZSIvPjxlbGxpcHNlIGN4PSIzMiIgY3k9IjE2IiByeD0iMjAiIHJ5PSI5IiBmaWxsPSIjMzhiZGY4IiBzdHJva2U9IiMwMDVhOWUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik0xMiAyOGMwIDUgOSA5IDIwIDlzMjAtNCAyMC05IiBmaWxsPSJub25lIiBzdHJva2U9IiNiYWU2ZmQiIHN0cm9rZS13aWR0aD0iMi4yIi8+PHBhdGggZD0iTTEyIDQwYzAgNSA5IDkgMjAgOXMyMC00IDIwLTkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2JhZTZmZCIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48L3N2Zz4=;" value="" vertex="1">
+          <mxGeometry height="52" width="52" x="112" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="redis_box" parent="data_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#b45309;strokeWidth=2;dashed=1;verticalAlign=bottom;spacingBottom=12;fontSize=11;" value="&lt;b style=&quot;color:#111827; font-size:13px;&quot;&gt;Redis 7 (redis:6379) — Opsional&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;redis:7-alpine · Port host :6379&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#92400e&quot;&gt;Bonus M6: cache-aside idempotency&lt;/font&gt;" vertex="1">
+          <mxGeometry height="142" width="276" x="18" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="redis_icon" parent="redis_box" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48cG9seWdvbiBwb2ludHM9IjMyLDggNTYsMTkgMzIsMzAgOCwxOSIgZmlsbD0iI2Y1OWUwYiIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cG9seWxpbmUgcG9pbnRzPSI4LDMxIDMyLDQyIDU2LDMxIiBmaWxsPSJub25lIiBzdHJva2U9IiNiNDUzMDkiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBvbHlsaW5lIHBvaW50cz0iOCw0MyAzMiw1NCA1Niw0MyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMTkiIHI9IjMiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4=;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="114" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="e_browser_nginx" edge="1" parent="1" source="browser_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#334155;fontSize=11;fontColor=#111827;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="nginx_box" value="HTTP JSON (:3000)&lt;br&gt;Authorization: Bearer JWT&lt;br&gt;Idempotency-Key (UUID)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_nginx_api" edge="1" parent="1" source="nginx_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#0078D4;fontSize=11;fontColor=#111827;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="api_box" value="/api/* &amp;amp; /health&lt;br&gt;proxy → api:8080">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_api_pg" edge="1" parent="1" source="api_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#005a9e;fontSize=11;fontColor=#111827;labelBackgroundColor=#ffffff;exitX=1;exitY=0.4;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pg_box" value="Prisma 7 ORM &amp;amp; SQL&lt;br&gt;db:5432">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_api_redis" edge="1" parent="1" source="api_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.8;strokeColor=#b45309;dashed=1;fontSize=11;fontColor=#92400e;labelBackgroundColor=#ffffff;exitX=1;exitY=0.78;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="redis_box" value="opsional: cache-aside&lt;br&gt;respons idempotency">
+          <mxGeometry relative="1" x="0.15" as="geometry">
+            <Array as="points">
+              <mxPoint x="1198" y="397" />
+              <mxPoint x="1198" y="499" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="footer_note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;strokeWidth=1;align=center;verticalAlign=middle;fontSize=11;fontColor=#334151;" value="&lt;b&gt;Catatan:&lt;/b&gt; Garis solid = jalur wajib (&lt;code&gt;docker compose up --build&lt;/code&gt;) · Garis putus-putus = komponen opsional (Redis M6); jika Redis tidak aktif, konsistensi saldo &amp;amp; idempotency tetap dijamin penuh oleh PostgreSQL 17." vertex="1">
+          <mxGeometry height="36" width="1560" x="40" y="628" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
