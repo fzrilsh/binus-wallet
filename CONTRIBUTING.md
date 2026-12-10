@@ -1,12 +1,12 @@
-# Panduan Kolaborasi Dompet Digital Kampus
+# Contributing Guide
 
-Dokumen ini mengatur alur branch, format Pull Request, dan aturan review tim lima orang di repository `fzrilsh/dompet-digital-kampus`.
+This guide defines the branching, commit, Pull Request (PR), and code review workflow for the five-person team working on `fzrilsh/dompet-digital-kampus`.
 
-## 1. Alur Branch (GitHub Flow)
+## 1. Branching Workflow (GitHub Flow)
 
-`main` adalah satu-satunya branch permanen dan harus selalu bisa di-build serta lolos CI. Push langsung ke `main` dinonaktifkan, jadi setiap perubahan harus masuk lewat Pull Request (PR).
+`main` is the only permanent branch and must stay buildable with passing CI checks at all times. Direct pushes to `main` are blocked, so every change goes through a Pull Request.
 
-Buat branch kerja dari `main` terbaru dengan format `<type>/<TASK-ID>-<deskripsi-singkat>`:
+Create working branches from the latest `main` using the format `<type>/<TASK-ID>-<short-description>`:
 - `feat/BE-02-transfer-service`
 - `feat/FE-02-transfer-page`
 - `fix/BE-01-problem-details`
@@ -14,39 +14,39 @@ Buat branch kerja dari `main` terbaru dengan format `<type>/<TASK-ID>-<deskripsi
 - `docs/D-06-adr`
 - `chore/S-05-docker-postgres`
 
-## 2. Standar Commit dan Judul PR (Conventional Commits)
+## 2. Commits and PR Titles (Conventional Commits)
 
-Repository ini memakai Squash and Merge, sehingga judul PR menjadi pesan commit di `main`. Workflow `PR Title Check` memvalidasi judul PR secara otomatis.
+This repository uses Squash and Merge, so the PR title becomes the commit message on `main`. The `PR Title Check` workflow validates every PR title automatically.
 
-Gunakan format `<type>(<scope>): <ringkasan singkat dalam bahasa Inggris>` dengan pilihan `type`:
-- `feat`: fitur baru
-- `fix`: perbaikan bug
-- `docs`: dokumentasi (`README`, ADR, OpenAPI, diagram)
-- `test`: penambahan atau perbaikan test
-- `refactor`: perapihan kode tanpa mengubah perilaku
-- `chore`: pengaturan repo, config, atau dependencies
-- `ci`: perubahan workflow GitHub Actions
-- `build`: perubahan Dockerfile atau skrip build
+Use `<type>(<scope>): <short summary>` with one of these types:
+- `feat`: new feature
+- `fix`: bug fix
+- `docs`: documentation (`README`, ADR, OpenAPI, diagrams)
+- `test`: adding or updating tests
+- `refactor`: code cleanup without changing behavior
+- `chore`: repository setup, configuration, or dependencies
+- `ci`: GitHub Actions workflow changes
+- `build`: Dockerfile or build script changes
 
-Contoh:
+Examples:
 - `feat(transfer): implement idempotent transfer with row locking`
 - `fix(auth): return 401 problem details on expired token`
 - `test(transfer): add concurrent double-pay test T-02`
 
-Pastikan setiap anggota commit menggunakan akun GitHub pribadi masing-masing.
+Each team member must commit using their own personal GitHub account.
 
-## 3. Aturan Pull Request dan Code Review
+## 3. Pull Requests and Code Review
 
-1. Usahakan satu PR tetap kecil dan fokus (sebaiknya di bawah 400 baris perubahan).
-2. Setiap PR butuh minimal satu approval dari anggota tim serta approval dari Code Owner area yang diubah.
-3. PR yang menyentuh transaksi, saldo, atau idempotency (`TransferService`, `TopupService`, maupun schema/migration Prisma) harus diberi label `special-case` dan di-review oleh Fazril (P1).
-4. Review PR diselesaikan maksimal dalam 24 jam sejak dibuka, dengan prioritas pada task jalur kritis.
-5. Awali komentar review dengan label berikut agar statusnya jelas:
-   - `blocker:` harus diperbaiki sebelum merge
-   - `saran:` usulan perbaikan yang bersifat opsional
-   - `tanya:` butuh klarifikasi dari penulis PR
-6. Semua thread komentar harus berstatus resolved dan seluruh check CI harus hijau sebelum merge.
+1. Keep each PR small and focused (under 400 changed lines when possible).
+2. Every PR requires at least one team approval plus approval from the relevant Code Owner.
+3. PRs touching transfers, balances, idempotency, or Prisma schemas (`TransferService`, `TopupService`, `backend/prisma/`) must carry the `special-case` label and be reviewed by Fazril (P1).
+4. Review PRs within 24 hours of opening, prioritizing critical-path tasks.
+5. Prefix review comments so expectations stay clear:
+   - `blocker:` must be fixed before merge
+   - `suggestion:` optional improvement
+   - `question:` needs clarification from the author
+6. Resolve all review threads and wait for green CI checks before merging.
 
-## 4. Menjaga Kredensial dan Rahasia
+## 4. Handling Secrets and Credentials
 
-Jangan commit file `.env`, password database, JWT secret, atau kredensial apa pun ke repository. Simpan konfigurasi sensitif di `.env` lokal dan perbarui `.env.example` memakai nilai placeholder jika menambah variabel baru. GitHub Secret Scanning dan Push Protection aktif di repo ini.
+Never commit `.env` files, real database passwords, private keys, or `JWT_SECRET` values. Keep sensitive configuration in a local `.env` file and update `.env.example` with placeholder values whenever adding new environment variables. GitHub Secret Scanning and Push Protection are enabled on this repository.
