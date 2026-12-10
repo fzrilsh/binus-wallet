@@ -1,26 +1,29 @@
-# Code Ownership — Binus Wallet
-# Catatan: Hanya sertakan username GitHub yang sudah terkonfirmasi agar parser GitHub CODEOWNERS valid.
-# TODO: Tambahkan handle GitHub P2 (Ufai) dan P4 (Nathan) setelah dikonfirmasi.
+# Code Ownership: Binus Wallet
+# GitHub CODEOWNERS uses last-match-wins, so more specific paths appear below parent directories.
+# Every path lists at least two owners (primary and backup) so no author is blocked from getting a review.
 
-# Default fallback owner
-* @fzrilsh
+# Default fallback owners (P1 and P3)
+* @fzrilsh @kevinvalentinoyi
 
-# Database schema, migrations, & core transfer special-case (P1)
-/backend/prisma/ @fzrilsh
-/backend/src/services/transfer* @fzrilsh
-/backend/src/controllers/me/transfers* @fzrilsh
+# General backend (P2 and P1)
+/backend/ @Ufaii01 @fzrilsh
 
-# Integration tests, Docker, environment template, & scripts (P3 + P1)
+# Database schema, migrations, and transfer special-case module (P1, backup P2)
+/backend/prisma/ @fzrilsh @Ufaii01
+/backend/src/services/transfer* @fzrilsh @Ufaii01
+/backend/src/controllers/me/transfers* @fzrilsh @Ufaii01
+
+# Integration tests, Docker, environment template, and scripts (P3 and P1)
 /backend/tests/ @kevinvalentinoyi @fzrilsh
-/docker-compose.yml @kevinvalentinoyi
-/.env.example @kevinvalentinoyi
+/docker-compose.yml @kevinvalentinoyi @fzrilsh
+/.env.example @kevinvalentinoyi @fzrilsh
 /scripts/ @kevinvalentinoyi @fzrilsh
 
-# GitHub governance & CI/CD
+# Repository configuration and CI workflows (P1 and P3)
 /.github/ @fzrilsh @kevinvalentinoyi
 
-# Frontend (P5; TODO: tambah P4 Nathan)
-/frontend/ @sponjb0b
+# Frontend (P4 and P5)
+/frontend/ @thanthun @sponjb0b
 
-# Documentation & architecture diagrams (P5 + P1)
+# Documentation and architecture diagrams (P5 and P1)
 /docs/ @sponjb0b @fzrilsh

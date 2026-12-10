@@ -1,5 +1,5 @@
 name: Task Backlog
-description: Buat issue baru untuk task fitur, infrastruktur, testing, atau dokumentasi.
+description: Buat issue untuk task fitur, database, testing, Docker, atau dokumentasi.
 title: "[TASK-ID] Judul singkat task"
 labels: []
 body:
@@ -38,13 +38,13 @@ body:
     id: depends_on
     attributes:
       label: Depends on
-      description: ID task atau issue yang harus selesai lebih dulu (opsional)
+      description: Kode task atau issue yang harus selesai lebih dulu (opsional)
       placeholder: "D-02, DB-01"
   - type: textarea
     id: description
     attributes:
       label: Deskripsi
-      description: Jelaskan ruang lingkup pekerjaan yang perlu dilakukan.
+      description: Jelaskan apa yang perlu dikerjakan.
     validations:
       required: true
   - type: textarea
