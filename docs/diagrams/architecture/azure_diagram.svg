@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1660 925" width="1660" height="925" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0078D4"/>
+    </marker>
+    <marker id="arrow-darkblue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#005a9e"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#166534"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+    <!-- Reusable Container App Replica Icon -->
+    <g id="icon-container-app">
+      <polygon points="24,4 42,14 42,34 24,44 6,34 6,14" fill="#6366f1" fill-opacity="0.16" stroke="#6366f1" stroke-width="2"/>
+      <polygon points="24,10 36,17 36,31 24,38 12,31 12,17" fill="#38bdf8" stroke="#0078D4" stroke-width="1.6"/>
+      <path d="M24 10v28M12 17l12 7 12-7" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+    </g>
+  </defs>
+
+  <!-- Solid White Canvas for GitHub Light & Dark Mode -->
+  <rect width="1660" height="925" fill="#ffffff"/>
+
+  <!-- Title Banner -->
+  <rect x="40" y="20" width="1560" height="60" rx="10" fill="#ebf4fc" stroke="#0078D4" stroke-width="2"/>
+  <text x="820" y="46" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">Arsitektur Deployment Microsoft Azure: Dompet Digital Kampus</text>
+  <text x="820" y="66" text-anchor="middle" font-size="12" fill="#374151">React + TypeScript SPA · Express 5 + TypeScript + Prisma 7 (Node 24 LTS) · Azure Database for PostgreSQL v17 · Azure Managed Redis · Azure Front Door (CDN)</text>
+
+  <!-- ==================== CLIENT GROUP ==================== -->
+  <rect x="40" y="110" width="220" height="360" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="150" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Pengguna (Client)</text>
+
+  <!-- Pengguna Kampus -->
+  <rect x="60" y="155" width="180" height="130" rx="10" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+  <g transform="translate(126, 167)">
+    <circle cx="24" cy="14" r="9" fill="#38bdf8" stroke="#0078D4" stroke-width="1.8"/>
+    <path d="M8 42c0-9 7-15 16-15s16 6 16 15z" fill="#0078D4"/>
+  </g>
+  <text x="150" y="236" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">Pengguna Kampus</text>
+  <text x="150" y="253" text-anchor="middle" font-size="12" fill="#111827">Role: USER</text>
+  <text x="150" y="269" text-anchor="middle" font-size="11.5" fill="#374151">/app/* · Browser / Mobile</text>
+
+  <!-- Admin Kampus -->
+  <rect x="60" y="315" width="180" height="130" rx="10" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+  <g transform="translate(126, 327)">
+    <circle cx="24" cy="24" r="18" fill="none" stroke="#6366f1" stroke-width="2.2"/>
+    <circle cx="24" cy="18" r="6" fill="#38bdf8" stroke="#0078D4" stroke-width="1.5"/>
+    <path d="M13 35c0-6 5-10 11-10s11 4 11 10z" fill="#0078D4"/>
+    <circle cx="24" cy="6" r="3" fill="#6366f1"/>
+    <circle cx="42" cy="24" r="3" fill="#6366f1"/>
+    <circle cx="6" cy="24" r="3" fill="#6366f1"/>
+  </g>
+  <text x="150" y="396" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">Admin Kampus</text>
+  <text x="150" y="413" text-anchor="middle" font-size="12" fill="#111827">Role: ADMIN</text>
+  <text x="150" y="429" text-anchor="middle" font-size="11.5" fill="#374151">/admin/* · Browser</text>
+
+  <!-- ==================== EDGE, CDN & FRONTEND ==================== -->
+  <rect x="310" y="110" width="260" height="480" rx="12" fill="#f0f7ff" stroke="#0078D4" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="440" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Edge, CDN &amp; Frontend</text>
+
+  <!-- Azure Front Door -->
+  <rect x="330" y="155" width="220" height="175" rx="10" fill="#ebf4fc" stroke="#0078D4" stroke-width="2"/>
+  <g transform="translate(416, 167)">
+    <path d="M12 36a9 9 0 0 1 0-18 12 12 0 0 1 23-3 8 8 0 0 1 1 16H12z" fill="#38bdf8" stroke="#0078D4" stroke-width="1.8"/>
+    <rect x="20" y="14" width="14" height="24" rx="2" fill="#0078D4"/>
+    <polygon points="24,20 31,26 24,32" fill="#ffffff"/>
+  </g>
+  <text x="440" y="237" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">Azure Front Door</text>
+  <text x="440" y="253" text-anchor="middle" font-size="11.5" font-weight="600" fill="#005a9e">CDN · WAF · HTTPS/TLS</text>
+  <text x="440" y="271" text-anchor="middle" font-size="11" fill="#1f2937">Path Routing:</text>
+  <text x="440" y="287" text-anchor="middle" font-size="11" fill="#1f2937">• /* → Frontend SPA</text>
+  <text x="440" y="303" text-anchor="middle" font-size="11" fill="#1f2937">• /api/* → Backend API</text>
+
+  <!-- Azure Static Web Apps -->
+  <rect x="330" y="415" width="220" height="145" rx="10" fill="#ffffff" stroke="#0078D4" stroke-width="1.5"/>
+  <g transform="translate(416, 427)">
+    <rect x="4" y="8" width="40" height="32" rx="4" fill="#0078D4"/>
+    <rect x="4" y="8" width="40" height="9" rx="3" fill="#005a9e"/>
+    <circle cx="10" cy="12.5" r="1.5" fill="#bae6fd"/>
+    <circle cx="15" cy="12.5" r="1.5" fill="#bae6fd"/>
+    <circle cx="20" cy="12.5" r="1.5" fill="#bae6fd"/>
+    <text x="24" y="32" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">&lt;/&gt;</text>
+  </g>
+  <text x="440" y="492" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111827">Azure Static Web Apps /</text>
+  <text x="440" y="507" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111827">Storage Static Website</text>
+  <text x="440" y="525" text-anchor="middle" font-size="11" fill="#374151">React + TypeScript + Vite</text>
+  <text x="440" y="541" text-anchor="middle" font-size="11" fill="#374151">(Static HTML, JS, CSS)</text>
+
+  <!-- ==================== AZURE VIRTUAL NETWORK ==================== -->
+  <rect x="620" y="110" width="670" height="600" rx="14" fill="#f5faff" stroke="#0078D4" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- VNet Icon -->
+  <g transform="translate(634, 118)">
+    <polyline points="8,6 2,13 8,20" fill="none" stroke="#0078D4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="20,6 26,13 20,20" fill="none" stroke="#0078D4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="10" cy="13" r="1.8" fill="#16a34a"/>
+    <circle cx="14" cy="13" r="1.8" fill="#16a34a"/>
+    <circle cx="18" cy="13" r="1.8" fill="#16a34a"/>
+  </g>
+  <text x="670" y="136" font-size="13" font-weight="700" fill="#111827">Azure Virtual Network (VNet)</text>
+
+  <!-- App Subnet: Azure Container Apps -->
+  <rect x="645" y="158" width="620" height="295" rx="12" fill="#ffffff" stroke="#0078D4" stroke-width="1.2"/>
+  <g transform="translate(657, 166)">
+    <rect x="2" y="2" width="22" height="22" rx="3" fill="#ede9fe" stroke="#6366f1" stroke-width="1.5"/>
+    <rect x="6" y="6" width="6" height="6" fill="#6366f1"/>
+    <rect x="14" y="6" width="6" height="6" fill="#6366f1"/>
+    <rect x="6" y="14" width="6" height="6" fill="#6366f1"/>
+    <rect x="14" y="14" width="6" height="6" fill="#38bdf8"/>
+  </g>
+  <text x="690" y="182" font-size="12" font-weight="700" fill="#111827">App Subnet: Azure Container Apps (Auto-Scaling)</text>
+
+  <!-- Managed Ingress / Load Balancer -->
+  <rect x="665" y="202" width="580" height="64" rx="10" fill="#ebf4fc" stroke="#0078D4" stroke-width="1.5"/>
+  <g transform="translate(681, 214)">
+    <polygon points="20,2 38,20 20,38 2,20" fill="#22c55e" stroke="#15803d" stroke-width="1.8"/>
+    <circle cx="20" cy="20" r="6" fill="#ffffff"/>
+    <circle cx="20" cy="20" r="2.5" fill="#15803d"/>
+  </g>
+  <text x="733" y="229" font-size="11.5" font-weight="700" fill="#111827">Managed Ingress / Load Balancer</text>
+  <text x="733" y="247" font-size="11" fill="#374151">Health Probe: GET /health · Forward Header Authorization &amp; Idempotency-Key</text>
+
+  <!-- API Replica 1 -->
+  <rect x="665" y="298" width="175" height="135" rx="10" fill="#ecfdf5" stroke="#166534" stroke-width="1.5"/>
+  <use href="#icon-container-app" x="728" y="308"/>
+  <text x="752" y="374" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">API Replica 1</text>
+  <text x="752" y="389" text-anchor="middle" font-size="11" fill="#111827">Express 5 + TS + Prisma 7</text>
+  <text x="752" y="404" text-anchor="middle" font-size="10.5" fill="#374151">Node 24 · Stateless JWT</text>
+  <text x="752" y="419" text-anchor="middle" font-size="10.5" fill="#374151">/api/auth, /me, /admin</text>
+
+  <!-- API Replica 2 -->
+  <rect x="867" y="298" width="175" height="135" rx="10" fill="#ecfdf5" stroke="#166534" stroke-width="1.5"/>
+  <use href="#icon-container-app" x="930" y="308"/>
+  <text x="954" y="374" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">API Replica 2</text>
+  <text x="954" y="389" text-anchor="middle" font-size="11" fill="#111827">Express 5 + TS + Prisma 7</text>
+  <text x="954" y="404" text-anchor="middle" font-size="10.5" fill="#374151">Node 24 · Stateless JWT</text>
+  <text x="954" y="419" text-anchor="middle" font-size="10.5" fill="#374151">/api/auth, /me, /admin</text>
+
+  <!-- API Replica N -->
+  <rect x="1070" y="298" width="175" height="135" rx="10" fill="#f0fdf4" stroke="#166534" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <use href="#icon-container-app" x="1133" y="308"/>
+  <text x="1157" y="374" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">API Replica N</text>
+  <text x="1157" y="389" text-anchor="middle" font-size="11" fill="#111827">Express 5 + TS + Prisma 7</text>
+  <text x="1157" y="404" text-anchor="middle" font-size="10.5" fill="#374151">Auto-Scale (1..N)</text>
+  <text x="1157" y="419" text-anchor="middle" font-size="10.5" fill="#374151">HTTP / CPU Rules</text>
+
+  <!-- Ingress -> Replicas arrows -->
+  <line x1="752" y1="266" x2="752" y2="296" stroke="#166534" stroke-width="1.5" marker-end="url(#arrow-green)"/>
+  <line x1="954" y1="266" x2="954" y2="296" stroke="#166534" stroke-width="1.5" marker-end="url(#arrow-green)"/>
+  <line x1="1157" y1="266" x2="1157" y2="296" stroke="#166534" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow-green)"/>
+
+  <!-- Private Data Subnet -->
+  <rect x="645" y="485" width="620" height="205" rx="16" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+
+  <!-- App Subnet -> PostgreSQL & Redis arrows (drawn before subnet title so text stays crisp) -->
+  <line x1="805" y1="453" x2="805" y2="521" stroke="#005a9e" stroke-width="2" marker-end="url(#arrow-darkblue)"/>
+  <rect x="742" y="458" width="126" height="19" rx="3" fill="#f5faff"/>
+  <text x="805" y="471" text-anchor="middle" font-size="11" fill="#111827">Prisma 7 ORM (TLS)</text>
+
+  <line x1="1105" y1="453" x2="1105" y2="521" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow-amber)"/>
+  <rect x="1016" y="458" width="178" height="19" rx="3" fill="#f5faff"/>
+  <text x="1105" y="471" text-anchor="middle" font-size="11" fill="#111827">Cache-Aside &amp; Rate Limit (TLS)</text>
+
+  <rect x="735" y="493" width="440" height="18" rx="3" fill="#f8fafc"/>
+  <text x="955" y="507" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">Private Data Subnet (Private Endpoints, Tidak Terekspos ke Internet Publik)</text>
+
+  <!-- Azure Database for PostgreSQL -->
+  <rect x="670" y="523" width="270" height="150" rx="10" fill="#ebf4fc" stroke="#005a9e" stroke-width="2"/>
+  <g transform="translate(781, 531)">
+    <path d="M8 12c0-4.5 7-8 16-8s16 3.5 16 8v24c0 4.5-7 8-16 8s-16-3.5-16-8V12z" fill="#005a9e"/>
+    <ellipse cx="24" cy="12" rx="16" ry="7" fill="#38bdf8" stroke="#005a9e" stroke-width="1.6"/>
+    <path d="M8 21c0 4 7 7 16 7s16-3 16-7" fill="none" stroke="#bae6fd" stroke-width="1.8"/>
+    <path d="M8 30c0 4 7 7 16 7s16-3 16-7" fill="none" stroke="#bae6fd" stroke-width="1.8"/>
+  </g>
+  <text x="805" y="601" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">Azure Database for PostgreSQL</text>
+  <text x="805" y="616" text-anchor="middle" font-size="11" fill="#111827">Flexible Server v17 + PgBouncer</text>
+  <text x="805" y="631" text-anchor="middle" font-size="10.5" fill="#1f2937">DB: dompet_digital_kampus</text>
+  <text x="805" y="646" text-anchor="middle" font-size="10.5" fill="#1f2937">ACID · CHECK (balance &gt;= 0)</text>
+  <text x="805" y="661" text-anchor="middle" font-size="10.5" fill="#1f2937">UNIQUE (initiated_by_user_id, idempotency_key)</text>
+
+  <!-- Azure Managed Redis -->
+  <rect x="970" y="523" width="270" height="150" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+  <g transform="translate(1081, 535)">
+    <polygon points="24,4 42,13 24,22 6,13" fill="#f59e0b" stroke="#b45309" stroke-width="1.6" stroke-linejoin="round"/>
+    <polyline points="6,23 24,32 42,23" fill="none" stroke="#b45309" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="6,32 24,41 42,32" fill="none" stroke="#b45309" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="24" cy="13" r="2.2" fill="#ffffff"/>
+  </g>
+  <text x="1105" y="608" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">Azure Managed Redis</text>
+  <text x="1105" y="625" text-anchor="middle" font-size="10.5" fill="#1f2937">• Cache Idempotency (TTL 24j)</text>
+  <text x="1105" y="641" text-anchor="middle" font-size="10.5" fill="#1f2937">• express-rate-limit Redis Store</text>
+  <text x="1105" y="657" text-anchor="middle" font-size="10.5" fill="#1f2937">• Fallback aman ke DB jika mati</text>
+
+  <!-- ==================== SECURITY, REGISTRY & MONITORING ==================== -->
+  <rect x="1350" y="110" width="250" height="600" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="1475" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Security, Registry &amp; Monitoring</text>
+
+  <!-- Azure Key Vault -->
+  <rect x="1370" y="158" width="210" height="150" rx="10" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+  <g transform="translate(1451, 170)">
+    <circle cx="24" cy="24" r="19" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <circle cx="24" cy="18" r="6" fill="none" stroke="#b45309" stroke-width="2.5"/>
+    <path d="M24 24v12M24 31h5M24 35h4" stroke="#b45309" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <text x="1475" y="241" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">Azure Key Vault</text>
+  <text x="1475" y="257" text-anchor="middle" font-size="10.5" fill="#374151">Secrets via Managed Identity:</text>
+  <text x="1475" y="272" text-anchor="middle" font-size="10.5" fill="#374151">• JWT_SECRET</text>
+  <text x="1475" y="287" text-anchor="middle" font-size="10.5" fill="#374151">• DATABASE_URL &amp; REDIS_URL</text>
+
+  <!-- Azure Container Registry -->
+  <rect x="1370" y="340" width="210" height="135" rx="10" fill="#ebf4fc" stroke="#0078D4" stroke-width="1.5"/>
+  <g transform="translate(1451, 352)">
+    <path d="M12 36a9 9 0 0 1 0-18 12 12 0 0 1 23-3 8 8 0 0 1 1 16H12z" fill="#0078D4"/>
+    <rect x="16" y="22" width="16" height="12" rx="1.5" fill="#bae6fd" stroke="#005a9e" stroke-width="1.2"/>
+    <line x1="21" y1="22" x2="21" y2="34" stroke="#005a9e" stroke-width="1.2"/>
+    <line x1="27" y1="22" x2="27" y2="34" stroke="#005a9e" stroke-width="1.2"/>
+  </g>
+  <text x="1475" y="421" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">Azure Container Registry</text>
+  <text x="1475" y="438" text-anchor="middle" font-size="10.5" fill="#374151">Docker Image Repository</text>
+  <text x="1475" y="454" text-anchor="middle" font-size="10.5" fill="#374151">(dompet-digital-kampus-api)</text>
+
+  <!-- Azure Monitor & Application Insights -->
+  <rect x="1370" y="510" width="210" height="155" rx="10" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+  <g transform="translate(1451, 522)">
+    <circle cx="24" cy="24" r="19" fill="#ebf4fc" stroke="#0078D4" stroke-width="2"/>
+    <path d="M12 30a13 13 0 0 1 24 0" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="24" y1="27" x2="32" y2="17" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="24" cy="27" r="2.8" fill="#111827"/>
+  </g>
+  <text x="1475" y="592" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">Azure Monitor &amp;</text>
+  <text x="1475" y="607" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">Application Insights</text>
+  <text x="1475" y="626" text-anchor="middle" font-size="10.5" fill="#374151">• Logs &amp; Auto-Scale Metrics</text>
+  <text x="1475" y="642" text-anchor="middle" font-size="10.5" fill="#374151">• Alerts &amp; Error Tracking (HTTP 5xx)</text>
+
+  <!-- ==================== CI/CD PIPELINE ==================== -->
+  <rect x="310" y="750" width="1290" height="145" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="955" y="773" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">CI/CD Pipeline</text>
+
+  <!-- GitHub Actions Box -->
+  <rect x="735" y="790" width="440" height="84" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <!-- GitHub Octocat Inline Vector -->
+  <g transform="translate(750, 804)">
+    <path d="M27.57 56.75C11.35 56.75 0 43.11 0 28.59 0 11.23 13.55 0 27.77 0 41.48 0 55 11.6 55 28.36 55 43.38 43.42 56.75 27.57 56.75Z" fill="#0d2636"/>
+    <path d="M21.62 50.54c0 1.22-.9 1.73-2.25 1.26C11.23 48.85 3.4 39.76 3.4 28.41 3.4 13.06 16.13 3.38 27.16 3.38c14.32 0 24.5 12.11 24.5 24.88 0 10.55-6.57 20.25-16.43 23.66-1.11.31-1.8-.3-1.8-1.32v-7.38c0-1.43-.57-2.96-1.61-4.02 4-.47 6.43-1.5 8.29-3.48 1.82-1.87 2.64-4.61 2.8-8 .1-2.7-.6-5.32-2.49-7.33.66-1.65.77-3.84-.23-6.55-1.98-.16-4.24 1.07-6.55 2.54-4.06-1.09-8.12-1.23-12.18.06-1.81-1.22-3.46-2.59-6.61-2.6-.83 2.39-.96 4.58-.25 6.51-2.25 2.58-2.5 5.1-2.46 7.62.25 4.86 1.97 7.32 3.88 8.79 1.59 1.22 3.82 1.98 7.22 2.49-.91.94-1.42 2.05-1.51 3.35-2 .94-4.85 1.41-6.81-1.45-.87-1.44-2.07-3.06-4.33-3.05-.37-.02-.74.13-.79.3-.05.18.16.56.41.71 1.98 1.3 2.3 2.03 3.11 3.81.75 2.07 2.05 2.88 3.46 3.43 1.44.53 3.76.38 4.84 0Z" fill="#ffffff"/>
+  </g>
+  <text x="815" y="814" font-size="12" font-weight="700" fill="#111827">GitHub Actions (CI/CD)</text>
+  <text x="815" y="831" font-size="11.5" fill="#374151">1. Build &amp; Lint Frontend (React + Vite)</text>
+  <text x="815" y="847" font-size="11.5" fill="#374151">2. Vitest + Supertest (Testcontainers PostgreSQL)</text>
+  <text x="815" y="863" font-size="11.5" fill="#374151">3. prisma migrate deploy &amp; Deploy Revisions</text>
+
+  <!-- ==================== CONNECTIONS ==================== -->
+  <!-- User -> Front Door -->
+  <path d="M 240 220 L 278 220 Q 285 220 285 213 L 285 214 Q 285 208 292 208 L 328 208" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow-slate)"/>
+  <rect x="263" y="201" width="44" height="16" rx="2" fill="#ffffff"/>
+  <text x="285" y="213" text-anchor="middle" font-size="11" fill="#111827">HTTPS</text>
+
+  <!-- Admin -> Front Door -->
+  <path d="M 240 380 L 278 380 Q 285 380 285 373 L 285 285 Q 285 278 292 278 L 328 278" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow-slate)"/>
+  <rect x="263" y="324" width="44" height="16" rx="2" fill="#ffffff"/>
+  <text x="285" y="336" text-anchor="middle" font-size="11" fill="#111827">HTTPS</text>
+
+  <!-- Front Door -> Static Web Apps -->
+  <line x1="440" y1="330" x2="440" y2="413" stroke="#0078D4" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+  <rect x="392" y="357" width="96" height="30" rx="3" fill="#f0f7ff"/>
+  <text x="440" y="370" text-anchor="middle" font-size="10.5" fill="#111827">/* Static Assets</text>
+  <text x="440" y="383" text-anchor="middle" font-size="10.5" fill="#111827">(Cached di Edge)</text>
+
+  <!-- Front Door -> Managed Ingress -->
+  <path d="M 550 242 L 600 242 Q 608 242 608 238 L 608 234 L 663 234" fill="none" stroke="#0078D4" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <rect x="590" y="230" width="36" height="16" rx="2" fill="#ffffff"/>
+  <text x="608" y="242" text-anchor="middle" font-size="11" fill="#111827">/api/*</text>
+
+  <!-- App Subnet -> Key Vault -->
+  <path d="M 1265 232 L 1368 232" fill="none" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow-amber)"/>
+  <rect x="1272" y="216" width="94" height="30" rx="3" fill="#ffffff"/>
+  <text x="1319" y="229" text-anchor="middle" font-size="10.5" fill="#111827">Ambil Secret</text>
+  <text x="1319" y="242" text-anchor="middle" font-size="10.5" fill="#111827">(Managed Identity)</text>
+
+  <!-- ACR -> App Subnet -->
+  <path d="M 1370 407 L 1326 407 Q 1318 407 1318 399 L 1318 387 Q 1318 379 1310 379 L 1267 379" fill="none" stroke="#0078D4" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow-blue)"/>
+  <rect x="1287" y="386" width="62" height="16" rx="2" fill="#ffffff"/>
+  <text x="1318" y="398" text-anchor="middle" font-size="10.5" fill="#111827">Pull Image</text>
+
+  <!-- VNet -> Azure Monitor -->
+  <path d="M 1290 620 L 1322 620 Q 1330 620 1330 612 L 1330 595 Q 1330 587 1338 587 L 1368 587" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow-gray)"/>
+  <rect x="1282" y="596" width="94" height="16" rx="2" fill="#ffffff"/>
+  <text x="1329" y="608" text-anchor="middle" font-size="10.5" fill="#111827">Telemetry &amp; Logs</text>
+
+  <!-- CI/CD 1: GitHub Actions -> Static Web Apps (Deploy SPA) -->
+  <path d="M 735 849 L 448 849 Q 440 849 440 841 L 440 562" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow-slate)"/>
+  <rect x="512" y="841" width="66" height="16" rx="2" fill="#ffffff"/>
+  <text x="545" y="853" text-anchor="middle" font-size="11" fill="#111827">Deploy SPA</text>
+
+  <!-- CI/CD 2: GitHub Actions -> Azure Front Door (Purge CDN Cache) -->
+  <path d="M 735 815 L 594 815 Q 586 815 586 807 L 586 303 Q 586 295 578 295 L 552 295" fill="none" stroke="#0078D4" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow-blue)"/>
+  <rect x="538" y="799" width="96" height="16" rx="2" fill="#ffffff"/>
+  <text x="586" y="811" text-anchor="middle" font-size="11" fill="#111827">Purge CDN Cache</text>
+
+  <!-- CI/CD 3: GitHub Actions -> App Subnet (Deploy Revision) -->
+  <path d="M 779 790 L 779 738 Q 779 730 771 730 L 614 730 Q 606 730 606 722 L 606 396 Q 606 388 614 388 L 643 388" fill="none" stroke="#166534" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow-green)"/>
+  <rect x="630" y="722" width="88" height="16" rx="2" fill="#ffffff"/>
+  <text x="674" y="734" text-anchor="middle" font-size="11" fill="#111827">Deploy Revision</text>
+
+  <!-- CI/CD 4: GitHub Actions -> ACR (Push Docker Image) -->
+  <path d="M 1175 832 L 1612 832 Q 1620 832 1620 824 L 1620 415 Q 1620 407 1612 407 L 1582 407" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow-slate)"/>
+  <rect x="1338" y="824" width="106" height="16" rx="2" fill="#ffffff"/>
+  <text x="1391" y="836" text-anchor="middle" font-size="11" fill="#111827">Push Docker Image</text>
+</svg>

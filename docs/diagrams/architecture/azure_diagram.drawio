@@ -1,0 +1,196 @@
+<mxfile host="app.diagrams.net" agent="Antigravity">
+  <diagram id="azure-arch-dompet-digital" name="Azure Architecture">
+    <mxGraphModel dx="1994" dy="1358" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1660" pageHeight="980" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ebf4fc;strokeColor=#0078D4;strokeWidth=2;align=center;verticalAlign=middle;" value="&lt;b style=&quot;font-size:18px; color:#111827;&quot;&gt;Arsitektur Deployment Microsoft Azure: Dompet Digital Kampus&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:12px; color:#374151;&quot;&gt;React + TypeScript SPA · Express 5 + TypeScript + Prisma 7 (Node 24 LTS) · Azure Database for PostgreSQL v17 · Azure Managed Redis · Azure Front Door (CDN)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="1560" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="client_group" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;dashed=1;verticalAlign=top;spacingTop=8;fontSize=13;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Pengguna (Client)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="360" width="220" x="40" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="user_box" parent="client_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#475569;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=10;fontSize=12;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Pengguna Kampus&lt;/b&gt;&lt;br&gt;Role: USER&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;/app/* · Browser / Mobile&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="180" x="20" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="user_icon" parent="user_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/identity/Users.svg;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="66" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_box" parent="client_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#475569;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=10;fontSize=12;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Admin Kampus&lt;/b&gt;&lt;br&gt;Role: ADMIN&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;/admin/* · Browser&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="180" x="20" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_icon" parent="admin_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/identity/Identity_Governance.svg;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="66" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_group" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f7ff;strokeColor=#0078D4;dashed=1;verticalAlign=top;spacingTop=8;fontSize=13;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Edge, CDN &amp;amp; Frontend&lt;/b&gt;" vertex="1">
+          <mxGeometry height="480" width="260" x="310" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="afd_box" parent="edge_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ebf4fc;strokeColor=#0078D4;strokeWidth=2;verticalAlign=bottom;spacingBottom=10;fontSize=11.5;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Azure Front Door&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#005a9e&quot;&gt;CDN · WAF · HTTPS/TLS&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#1f2937&quot;&gt;Path Routing:&lt;br&gt;• /* → Frontend SPA&lt;br&gt;• /api/* → Backend API&lt;/font&gt;" vertex="1">
+          <mxGeometry height="175" width="220" x="20" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="afd_icon" parent="afd_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/networking/Front_Doors.svg;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="86" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="spa_box" parent="edge_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0078D4;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=10;fontSize=11.5;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Azure Static Web Apps /&lt;br&gt;Storage Static Website&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;React + TypeScript + Vite&lt;br&gt;(Static HTML, JS, CSS)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="145" width="220" x="20" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="spa_icon" parent="spa_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/preview/Static_Apps.svg;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="86" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="vnet_group" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5faff;strokeColor=#0078D4;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=48;spacingTop=10;fontSize=13;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Azure Virtual Network (VNet)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="600" width="670" x="620" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="vnet_icon" parent="vnet_group" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/networking/Virtual_Networks.svg;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="12" y="6" as="geometry" />
+        </mxCell>
+        <mxCell id="app_subnet" parent="vnet_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0078D4;verticalAlign=top;align=left;spacingLeft=44;spacingTop=10;fontSize=12;" value="&lt;b style=&quot;color:#111827;&quot;&gt;App Subnet: Azure Container Apps (Auto-Scaling)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="295" width="620" x="25" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="aca_env_icon" parent="app_subnet" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/other/Container_App_Environments.svg;" value="" vertex="1">
+          <mxGeometry height="26" width="26" x="10" y="6" as="geometry" />
+        </mxCell>
+        <mxCell id="ingress_box" parent="app_subnet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ebf4fc;strokeColor=#0078D4;strokeWidth=1.5;align=left;spacingLeft=68;fontSize=11;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Managed Ingress / Load Balancer&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;Health Probe: GET /health · Forward Header Authorization &amp;amp; Idempotency-Key&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="580" x="20" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="ingress_icon" parent="ingress_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/networking/Load_Balancers.svg;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="16" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="api1_box" parent="app_subnet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#166534;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=8;fontSize=11;" value="&lt;b style=&quot;color:#111827;&quot;&gt;API Replica 1&lt;/b&gt;&lt;br&gt;Express 5 + TS + Prisma 7&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;Node 24 · Stateless JWT&lt;br&gt;/api/auth, /me, /admin&lt;/font&gt;" vertex="1">
+          <mxGeometry height="135" width="175" x="20" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="api1_icon" parent="api1_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/other/Worker_Container_App.svg;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="63" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="api2_box" parent="app_subnet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#166534;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=8;fontSize=11;" value="&lt;b style=&quot;color:#111827;&quot;&gt;API Replica 2&lt;/b&gt;&lt;br&gt;Express 5 + TS + Prisma 7&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;Node 24 · Stateless JWT&lt;br&gt;/api/auth, /me, /admin&lt;/font&gt;" vertex="1">
+          <mxGeometry height="135" width="175" x="222" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="api2_icon" parent="api2_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/other/Worker_Container_App.svg;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="63" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="apin_box" parent="app_subnet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#166534;strokeWidth=1.5;dashed=1;verticalAlign=bottom;spacingBottom=8;fontSize=11;" value="&lt;b style=&quot;color:#111827;&quot;&gt;API Replica N&lt;/b&gt;&lt;br&gt;Express 5 + TS + Prisma 7&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;Auto-Scale (1..N)&lt;br&gt;HTTP / CPU Rules&lt;/font&gt;" vertex="1">
+          <mxGeometry height="135" width="175" x="425" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="apin_icon" parent="apin_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/other/Worker_Container_App.svg;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="63" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ing_api1" edge="1" parent="app_subnet" source="ingress_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#166534;exitX=0.15;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="api1_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ing_api2" edge="1" parent="app_subnet" source="ingress_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#166534;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="api2_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ing_apin" edge="1" parent="app_subnet" source="ingress_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#166534;dashed=1;exitX=0.85;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="apin_box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="data_subnet" parent="vnet_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;verticalAlign=top;spacingTop=8;fontSize=12;arcSize=18;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Private Data Subnet (Private Endpoints, Tidak Terekspos ke Internet Publik)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="205" width="620" x="25" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="pg_box" parent="data_subnet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ebf4fc;strokeColor=#005a9e;strokeWidth=2;verticalAlign=bottom;spacingBottom=8;fontSize=11;" value="&lt;b style=&quot;color: rgb(17, 24, 39);&quot;&gt;Azure Database for PostgreSQL&lt;/b&gt;&lt;br&gt;Flexible Server v17 + PgBouncer&lt;br&gt;&lt;font color=&quot;#1f2937&quot;&gt;DB: dompet_digital_kampus&lt;br&gt;ACID · CHECK (balance &amp;gt;= 0)&lt;br&gt;UNIQUE (initiated_by_user_id, idempotency_key)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="150" width="270" x="25" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="pg_icon" parent="pg_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/databases/Azure_Database_PostgreSQL_Server.svg;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="111" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="redis_box" parent="data_subnet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#b45309;strokeWidth=2;verticalAlign=bottom;spacingBottom=12;fontSize=11;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Azure Managed Redis&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1f2937&quot;&gt;• Cache Idempotency (TTL 24j)&lt;br&gt;• express-rate-limit Redis Store&lt;br&gt;• Fallback aman ke DB jika mati&lt;/font&gt;" vertex="1">
+          <mxGeometry height="150" width="270" x="325" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="redis_icon" parent="redis_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/databases/Cache_Redis.svg;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="111" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="e_api_pg" edge="1" parent="vnet_group" source="app_subnet" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#005a9e;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pg_box" value="Prisma 7 ORM (TLS)">
+          <mxGeometry relative="1" x="-0.5467" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_api_redis" edge="1" parent="vnet_group" source="app_subnet" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#b45309;dashed=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="redis_box" value="Cache-Aside &amp;amp; Rate Limit (TLS)">
+          <mxGeometry relative="1" x="-0.5467" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="secops_group" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;dashed=1;verticalAlign=top;spacingTop=8;fontSize=13;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Security, Registry &amp;amp; Monitoring&lt;/b&gt;" vertex="1">
+          <mxGeometry height="600" width="250" x="1350" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="kv_box" parent="secops_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#b45309;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=10;fontSize=11;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Azure Key Vault&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;Secrets via Managed Identity:&lt;br&gt;• JWT_SECRET&lt;br&gt;• DATABASE_URL &amp;amp; REDIS_URL&lt;/font&gt;" vertex="1">
+          <mxGeometry height="150" width="210" x="20" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="kv_icon" parent="kv_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/security/Key_Vaults.svg;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="81" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="acr_box" parent="secops_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ebf4fc;strokeColor=#0078D4;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=10;fontSize=11;" value="&lt;b style=&quot;color:#111827;&quot;&gt;Azure Container Registry&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;Docker Image Repository&lt;br&gt;(dompet-digital-kampus-api)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="135" width="210" x="20" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="acr_icon" parent="acr_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/containers/Container_Registries.svg;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="81" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="mon_box" parent="secops_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#475569;strokeWidth=1.5;verticalAlign=bottom;spacingBottom=10;fontSize=11;" value="&lt;b style=&quot;color: rgb(17, 24, 39);&quot;&gt;Azure Monitor &amp;amp;&lt;br&gt;Application Insights&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;• Logs &amp;amp; Auto-Scale Metrics&lt;br&gt;•&amp;nbsp;Alerts &amp;amp; Error Tracking (HTTP 5xx)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="155" width="210" x="20" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="mon_icon" parent="mon_box" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/management_governance/Monitor.svg;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="81" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="cicd_group" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;dashed=1;verticalAlign=top;spacingTop=8;fontSize=13;" value="&lt;b style=&quot;color:#111827;&quot;&gt;CI/CD Pipeline&lt;/b&gt;" vertex="1">
+          <mxGeometry height="145" width="1290" x="310" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="gha_box" parent="cicd_group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=1.5;align=left;spacingLeft=78;fontSize=12;" value="&lt;b style=&quot;color:#111827;&quot;&gt;GitHub Actions (CI/CD)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#374151&quot;&gt;1. Build &amp;amp; Lint Frontend (React + Vite)&lt;br&gt;2. Vitest + Supertest (Testcontainers PostgreSQL)&lt;br&gt;3. prisma migrate deploy &amp;amp; Deploy Revisions&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="440" x="425" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="jktR09Oxu9BfUGcyn7v4-1" parent="gha_box" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NSA1Ni43NSIgd2lkdGg9IjU1IiBoZWlnaHQ9IjU2Ljc1Ij48cGF0aCBkPSJNMjcuNTcgNTYuNzVDMTEuMzUgNTYuNzUgMCA0My4xMSAwIDI4LjU5IDAgMTEuMjMgMTMuNTUgMCAyNy43NyAwIDQxLjQ4IDAgNTUgMTEuNiA1NSAyOC4zNiA1NSA0My4zOCA0My40MiA1Ni43NSAyNy41NyA1Ni43NVoiIGZpbGw9IiMwZDI2MzYiLz48cGF0aCBkPSJNMjEuNjIgNTAuNTRjMCAxLjIyLS45IDEuNzMtMi4yNSAxLjI2QzExLjIzIDQ4Ljg1IDMuNCAzOS43NiAzLjQgMjguNDEgMy40IDEzLjA2IDE2LjEzIDMuMzggMjcuMTYgMy4zOGMxNC4zMiAwIDI0LjUgMTIuMTEgMjQuNSAyNC44OCAwIDEwLjU1LTYuNTcgMjAuMjUtMTYuNDMgMjMuNjYtMS4xMS4zMS0xLjgtLjMtMS44LTEuMzJ2LTcuMzhjMC0xLjQzLS41Ny0yLjk2LTEuNjEtNC4wMiA0LS40NyA2LjQzLTEuNSA4LjI5LTMuNDggMS44Mi0xLjg3IDIuNjQtNC42MSAyLjgtOCAuMS0yLjctLjYtNS4zMi0yLjQ5LTcuMzMuNjYtMS42NS43Ny0zLjg0LS4yMy02LjU1LTEuOTgtLjE2LTQuMjQgMS4wNy02LjU1IDIuNTQtNC4wNi0xLjA5LTguMTItMS4yMy0xMi4xOC4wNi0xLjgxLTEuMjItMy40Ni0yLjU5LTYuNjEtMi42LS44MyAyLjM5LS45NiA0LjU4LS4yNSA2LjUxLTIuMjUgMi41OC0yLjUgNS4xLTIuNDYgNy42Mi4yNSA0Ljg2IDEuOTcgNy4zMiAzLjg4IDguNzkgMS41OSAxLjIyIDMuODIgMS45OCA3LjIyIDIuNDktLjkxLjk0LTEuNDIgMi4wNS0xLjUxIDMuMzUtMiAuOTQtNC44NSAxLjQxLTYuODEtMS40NS0uODctMS40NC0yLjA3LTMuMDYtNC4zMy0zLjA1LS4zNy0uMDItLjc0LjEzLS43OS4zLS4wNS4xOC4xNi41Ni40MS43MSAxLjk4IDEuMyAyLjMgMi4wMyAzLjExIDMuODEuNzUgMi4wNyAyLjA1IDIuODggMy40NiAzLjQzIDEuNDQuNTMgMy43Ni4zOCA0Ljg0IDBaIiBmaWxsPSIjZmZmZmZmIi8+PC9zdmc+;" value="" vertex="1">
+          <mxGeometry height="56.75" width="55" x="15" y="13.629999999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="e_user_afd" edge="1" parent="1" source="user_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#334155;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" target="afd_box" value="HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_admin_afd" edge="1" parent="1" source="admin_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#334155;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;" target="afd_box" value="HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_afd_spa" edge="1" parent="1" source="afd_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#0078D4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="spa_box" value="/* Static Assets&#xa;(Cached di Edge)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_afd_ingress" edge="1" parent="1" source="afd_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#0078D4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ingress_box" value="/api/*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_app_kv" edge="1" parent="1" source="app_subnet" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#b45309;dashed=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="kv_box" value="Ambil Secret&#xa;(Managed Identity)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_acr_app" edge="1" parent="1" source="acr_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#0078D4;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="app_subnet" value="Pull Image">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_app_mon" edge="1" parent="1" source="vnet_group" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#475569;dashed=1;exitX=1;exitY=0.85;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mon_box" value="Telemetry &amp;amp; Logs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gha_spa" edge="1" parent="1" source="gha_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#334155;labelBackgroundColor=#ffffff;exitX=0;exitY=0.7;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="spa_box" value="Deploy SPA">
+          <mxGeometry relative="1" x="-0.35" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="849" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_gha_afd" edge="1" parent="1" source="gha_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#0078D4;dashed=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.3;exitDx=0;exitDy=0;entryX=1;entryY=0.8;entryDx=0;entryDy=0;" target="afd_box" value="Purge CDN Cache">
+          <mxGeometry relative="1" x="-0.55" as="geometry">
+            <Array as="points">
+              <mxPoint x="586" y="815" />
+              <mxPoint x="586" y="295" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_gha_aca" edge="1" parent="1" source="gha_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#166534;dashed=1;labelBackgroundColor=#ffffff;exitX=0.1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.78;entryDx=0;entryDy=0;" target="app_subnet" value="Deploy Revision">
+          <mxGeometry relative="1" x="-0.45" as="geometry">
+            <Array as="points">
+              <mxPoint x="779" y="730" />
+              <mxPoint x="606" y="730" />
+              <mxPoint x="606" y="388" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_gha_acr" edge="1" parent="1" source="gha_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#334155;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="acr_box" value="Push Docker Image">
+          <mxGeometry relative="1" x="-0.536" as="geometry">
+            <Array as="points">
+              <mxPoint x="1620" y="832" />
+              <mxPoint x="1620" y="407.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
