@@ -6,3 +6,56 @@ generator client {
 datasource db {
   provider = "postgresql"
 }
+
+model User {
+  id           String   @id(map: "pk_users") @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  // Case-insensitive uniqueness enforced via uq_users_username_lower in SQL migration.
+  username     String   @db.VarChar(50)
+  fullName     String   @map("full_name") @db.VarChar(100)
+  passwordHash String   @map("password_hash") @db.VarChar(100)
+  role         String   @db.VarChar(10)
+  isActive     Boolean  @default(true) @map("is_active")
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  wallet                Wallet?
+  initiatedTransactions Transaction[] @relation("InitiatedTransactions")
+
+  @@map("users")
+}
+
+model Wallet {
+  id        String   @id(map: "pk_wallets") @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId    String   @unique(map: "uq_wallets_user_id") @map("user_id") @db.Uuid
+  balance   BigInt   @default(0) @db.BigInt
+  updatedAt DateTime @default(now()) @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  user                 User          @relation(fields: [userId], references: [id], onDelete: Restrict, onUpdate: Cascade, map: "fk_wallets_user_id")
+  sentTransactions     Transaction[] @relation("SentTransactions")
+  receivedTransactions Transaction[] @relation("ReceivedTransactions")
+
+  @@map("wallets")
+}
+
+model Transaction {
+  id                   String   @id(map: "pk_transactions") @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  type                 String   @db.VarChar(10)
+  senderWalletId       String?  @map("sender_wallet_id") @db.Uuid
+  receiverWalletId     String   @map("receiver_wallet_id") @db.Uuid
+  amount               BigInt   @db.BigInt
+  senderBalanceAfter   BigInt?  @map("sender_balance_after") @db.BigInt
+  receiverBalanceAfter BigInt?  @map("receiver_balance_after") @db.BigInt
+  note                 String?  @db.VarChar(140)
+  initiatedByUserId    String   @map("initiated_by_user_id") @db.Uuid
+  idempotencyKey       String   @map("idempotency_key") @db.Uuid
+  createdAt            DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  senderWallet    Wallet? @relation("SentTransactions", fields: [senderWalletId], references: [id], onDelete: Restrict, onUpdate: Cascade, map: "fk_transactions_sender_wallet_id")
+  receiverWallet  Wallet  @relation("ReceivedTransactions", fields: [receiverWalletId], references: [id], onDelete: Restrict, onUpdate: Cascade, map: "fk_transactions_receiver_wallet_id")
+  initiatedByUser User    @relation("InitiatedTransactions", fields: [initiatedByUserId], references: [id], onDelete: Restrict, onUpdate: Cascade, map: "fk_transactions_initiated_by_user_id")
+
+  @@unique([initiatedByUserId, idempotencyKey], map: "uq_transactions_idempotency")
+  @@index([senderWalletId, createdAt(sort: Desc)], map: "ix_transactions_sender_created")
+  @@index([receiverWalletId, createdAt(sort: Desc)], map: "ix_transactions_receiver_created")
+  @@index([createdAt(sort: Desc)], map: "ix_transactions_created_desc")
+  @@map("transactions")
+}
