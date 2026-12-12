@@ -1,8 +1,7 @@
 /*
   Styling memakai Tailwind CSS v4 (plugin @tailwindcss/vite, tanpa tailwind.config.js).
-  Warna dan ukuran mengikuti DESIGN.md. Pakai nama token di bawah (bg-primary, text-muted, text-in, ...),
+  Warna dan ukuran ada di blok @theme di bawah. Pakai nama token (bg-primary, text-muted, text-in, ...),
   jangan warna bawaan Tailwind (blue-600, gray-500, ...), supaya tampilan tetap satu gaya.
-  Kelas yang sering dipakai ulang (tombol, kartu, input, alert) ada di src/components/ui.ts.
 */
 
 @import 'tailwindcss';
