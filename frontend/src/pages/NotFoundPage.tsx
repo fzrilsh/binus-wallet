@@ -1,11 +1,8 @@
-import { Link } from 'react-router-dom'
-
 export function NotFoundPage() {
   return (
-    <div className="center-page">
-      <h1>404</h1>
-      <p>Halaman tidak ditemukan.</p>
-      <Link to="/">Kembali</Link>
+    <div className="grid place-content-center gap-2 py-16 text-center">
+      <h1 className="text-saldo font-semibold">404</h1>
+      <p>Halaman tidak ditemukan. Pilih halaman lewat link di atas.</p>
     </div>
   )
 }

@@ -1,31 +1,15 @@
-// Halaman sementara untuk fitur yang belum dikerjakan.
+// Halaman kosong sementara. Ganti dengan isi halaman asli saat issue-nya dikerjakan.
 
 interface Props {
   title: string
-  owner: string
-  endpoint: string
-  notes?: string[]
+  issue: string
 }
 
-export function PlaceholderPage({ title, owner, endpoint, notes = [] }: Props) {
+export function PlaceholderPage({ title, issue }: Props) {
   return (
     <section>
-      <h1>{title}</h1>
-      <div className="card placeholder">
-        <p>
-          Halaman ini belum dibuat. Dikerjakan oleh <strong>{owner}</strong>.
-        </p>
-        <p>
-          Endpoint: <code>{endpoint}</code>
-        </p>
-        {notes.length > 0 && (
-          <ul>
-            {notes.map((n) => (
-              <li key={n}>{n}</li>
-            ))}
-          </ul>
-        )}
-      </div>
+      <h1 className="mb-4 text-title font-semibold">{title}</h1>
+      <p className="text-muted">Halaman ini masih kosong. Dikerjakan di {issue}.</p>
     </section>
   )
 }
